@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Details | RujeeMart Canada</title>
+  <meta name="description" content="Learn to cook authentic Sri Lankan dishes with step-by-step instructions. Buy all required ingredients directly from our catalog.">
+  <link rel="canonical" href="https://rujeemart.ca/recipe.html">
+  
+  <!-- Robot Directives -->
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rujeemart.ca/recipe.html">
+  <meta property="og:title" content="Recipe Instructions | RujeeMart">
+  <meta property="og:description" content="Cook like a local with detailed lists and instructions.">
+  <meta property="og:image" content="assets/images/campaigns/og-home.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="RujeeMart Canada">
+  <meta property="og:locale" content="en_CA">
+  
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://rujeemart.ca/recipe.html">
+  <meta name="twitter:title" content="Recipe Instructions | RujeeMart">
+  <meta name="twitter:description" content="Cook like a local with detailed lists and instructions.">
+  <meta name="twitter:image" content="assets/images/campaigns/og-home.jpg">
+  
+  <!-- Fonts & Styling -->
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+  <!-- Accessibility Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <span>Delivery options shown at checkout. Authentic Sri Lankan groceries, wellness & treats.</span>
+    <a href="delivery.html">Delivery details</a>
+    <a href="track-order.html" style="margin-left: 10px;">Track order</a>
+  </div>
+
+  <!-- Global Sticky Header -->
+  <header class="site-header">
+    <div class="container header-main">
+      <!-- Logo -->
+      <a href="index.html" class="logo" aria-label="RujeeMart Home">
+        Rujee<span>Mart</span>
+      </a>
+      
+      <!-- Center Predictive Search -->
+      <div class="header-search">
+        <form class="search-form" action="search.html" method="get" role="search">
+          <div class="search-input-wrapper">
+            <svg class="search-icon-decor" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="search" name="q" class="search-input" placeholder="Search products, brands and categories..." autocomplete="off" aria-label="Search catalog" required>
+            <!-- Suggestions Overlay -->
+            <div class="search-suggestions" role="listbox" aria-label="Search suggestions"></div>
+          </div>
+          <button type="submit" class="search-btn" aria-label="Submit Search">Search</button>
+        </form>
+      </div>
+
+      <!-- Right Utilities -->
+      <div class="header-utilities">
+        <a href="account.html" class="utility-link" aria-label="Go to My Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+          <span class="utility-text">Account</span>
+        </a>
+        <a href="wishlist.html" class="utility-link" aria-label="View Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="utility-count wishlist-count" style="display: none;">0</span>
+          <span class="utility-text">Wishlist</span>
+        </a>
+        <a href="#" class="utility-link" data-action="toggle-cart" aria-label="Open Shopping Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="utility-count cart-count" style="display: none;">0</span>
+          <span class="utility-text">Cart</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Desktop Navigation Menu -->
+    <nav class="site-navigation" role="navigation" aria-label="Main navigation">
+      <div class="container nav-container">
+        <ul class="main-menu">
+          <li class="menu-item has-mega">
+            <a href="shop.html" class="menu-link">
+              Shop Categories
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <div class="mega-menu" id="mega-menu-content">
+              <!-- Column 1 -->
+              <div>
+                <div class="mega-col-title">Groceries</div>
+                <ul class="mega-list">
+                  <li><a href="category.html?slug=grocery">Rice & Flour</a></li>
+                  <li><a href="category.html?slug=grocery">Coconut Products</a></li>
+                  <li><a href="category.html?slug=grocery">Canned Goods</a></li>
+                  <li><a href="category.html?slug=grocery">Breakfast Items</a></li>
+                </ul>
+              </div>
+              <!-- Column 2 -->
+              <div>
+                <div class="mega-col-title">Spices & Seasoning</div>
+                <ul class="mega-list">
+                  <li><a href="category.html?slug=spices-cooking">Roasted Curry Powder</a></li>
+                  <li><a href="category.html?slug=spices-cooking">Chilli & Pepper</a></li>
+                  <li><a href="category.html?slug=spices-cooking">Whole Spices</a></li>
+                  <li><a href="category.html?slug=spices-cooking">Traditional Sauces</a></li>
+                </ul>
+              </div>
+              <!-- Column 3 -->
+              <div>
+                <div class="mega-col-title">Wellness & Beauty</div>
+                <ul class="mega-list">
+                  <li><a href="category.html?slug=ayurveda-wellness">Herbal Samahan Tea</a></li>
+                  <li><a href="category.html?slug=ayurveda-wellness">Ayurvedic Remedies</a></li>
+                  <li><a href="category.html?slug=beauty-personal-care">Gotukola Hair Oil</a></li>
+                  <li><a href="category.html?slug=beauty-personal-care">Herbal Bath Powders</a></li>
+                </ul>
+              </div>
+              <!-- Column 4 -->
+              <div>
+                <div class="mega-col-title">Bakery & Treats</div>
+                <ul class="mega-list">
+                  <li><a href="category.html?slug=cakes-bakery">Sri Lankan Butter Cake</a></li>
+                  <li><a href="category.html?slug=cakes-bakery">Sweet Love Cakes</a></li>
+                  <li><a href="category.html?slug=cakes-bakery">Tea-Time Rusks</a></li>
+                  <li><a href="category.html?slug=cakes-bakery">Traditional Sweets</a></li>
+                </ul>
+              </div>
+              <!-- Column 5 (Campaign) -->
+              <div class="mega-campaign-tile">
+                <div class="mega-campaign-title">Ceylon Spices</div>
+                <div class="mega-campaign-desc">100% authentic Alba Cinnamon & ground spice mixes.</div>
+                <a href="category.html?slug=spices-cooking" class="mega-campaign-btn">Shop Collection &rarr;</a>
+              </div>
+            </div>
+          </li>
+          <li class="menu-item"><a href="category.html?slug=grocery" class="menu-link">Grocery</a></li>
+          <li class="menu-item"><a href="category.html?slug=spices-cooking" class="menu-link">Spices & Cooking</a></li>
+          <li class="menu-item"><a href="category.html?slug=ayurveda-wellness" class="menu-link">Ayurveda & Wellness</a></li>
+          <li class="menu-item"><a href="category.html?slug=beauty-personal-care" class="menu-link">Beauty & Personal Care</a></li>
+          <li class="menu-item"><a href="category.html?slug=cakes-bakery" class="menu-link">Cakes & Bakery</a></li>
+          <li class="menu-item"><a href="brands.html" class="menu-link">Brands</a></li>
+          <li class="menu-item"><a href="new-arrivals.html" class="menu-link">New Arrivals</a></li>
+          <li class="menu-item"><a href="deals.html" class="menu-link">Deals</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content wrapper -->
+  <main id="main-content" role="main">
+    <div class="container" style="padding-top: var(--space-40); padding-bottom: var(--space-64);">
+  <nav aria-label="Breadcrumb">
+    <ol style="display: flex; list-style: none; font-size: var(--text-micro); color: var(--muted); gap: var(--space-8);">
+      <li><a href="index.html" style="color: var(--muted);">Home</a></li>
+      <li>/</li>
+      <li><a href="recipes.html" style="color: var(--muted);">Recipes</a></li>
+      <li>/</li>
+      <li id="recipe-breadcrumb-title" style="color: var(--green-950); font-weight: var(--weight-body-bold);">Recipe Name</li>
+    </ol>
+  </nav>
+
+  <div class="product-detail-layout" style="grid-template-columns: 7fr 5fr; gap: var(--space-48); margin-top: var(--space-20);">
+    <!-- Recipe Directions Column -->
+    <div>
+      <h1 id="recipe-detail-title" style="font-size: 36px; line-height: var(--lh-h2);">Loading Recipe...</h1>
+      <p class="muted" id="recipe-detail-desc" style="margin-top: var(--space-8); line-height: var(--lh-body); font-size: var(--text-body);"></p>
+      
+      <div style="display: flex; gap: var(--space-24); margin: var(--space-24) 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: var(--space-12) 0; font-size: var(--text-supporting); color: var(--green-950); font-weight: var(--weight-body-bold);">
+        <span id="recipe-prep-time">Prep: 0 mins</span>
+        <span id="recipe-cook-time">Cook: 0 mins</span>
+        <span id="recipe-servings">Servings: 4</span>
+      </div>
+
+      <h3 style="font-size: var(--text-h3-desktop); margin-bottom: var(--space-16);">Instructions</h3>
+      <ol id="recipe-steps-list" style="padding-left: var(--space-24); line-height: var(--lh-body); font-size: var(--text-supporting); color: var(--ink);">
+        <!-- Steps -->
+      </ol>
+
+      <div class="checkout-panel" style="margin-top: var(--space-32); background-color: var(--green-50);">
+        <h4 style="font-family: var(--font-headings); font-weight: var(--weight-body-bold); color: var(--green-950); margin-bottom: var(--space-8);">Cooking Notes & Cautions</h4>
+        <p class="muted" id="recipe-detail-cautions" style="font-size: var(--text-micro); line-height: var(--lh-supporting);"></p>
+      </div>
+    </div>
+    
+    <!-- Ingredients / Buy Column -->
+    <div class="checkout-summary-sticky" style="top: 120px;">
+      <h3 style="font-size: var(--text-supporting); text-transform: uppercase; margin-bottom: var(--space-20); border-bottom: 1px solid var(--border); padding-bottom: var(--space-8);">Required Ingredients</h3>
+      <div id="recipe-ingredients-list" style="margin-bottom: var(--space-24);">
+        <!-- Ingredients checklist -->
+      </div>
+      
+      <button class="btn btn-primary btn-full" onclick="addRecipeIngredientsToCart()">Add Available Ingredients to Cart</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  let currentRecipe = null;
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const params = new URLSearchParams(window.location.search);
+    const slug = params.get('slug');
+    if (!slug) {
+      window.location.href = 'recipes.html';
+      return;
+    }
+    
+    const recipe = RUJEEMART_DATA.recipes.find(r => r.slug === slug);
+    if (!recipe) {
+      window.location.href = '404.html';
+      return;
+    }
+    
+    currentRecipe = recipe;
+    
+    // Title & Meta
+    document.title = `${recipe.name} Recipe | RujeeMart Canada`;
+    document.getElementById('recipe-breadcrumb-title').textContent = recipe.name;
+    document.getElementById('recipe-detail-title').textContent = recipe.name;
+    document.getElementById('recipe-detail-desc').textContent = recipe.description;
+    
+    document.getElementById('recipe-prep-time').textContent = `Prep: ${recipe.prepTime}`;
+    document.getElementById('recipe-cook-time').textContent = `Cook: ${recipe.cookTime}`;
+    document.getElementById('recipe-servings').textContent = `Servings: ${recipe.servings}`;
+    
+    document.getElementById('recipe-detail-cautions').textContent = recipe.cautions || 'Please inspect product labels for allergy warnings prior to preparing recipes.';
+
+    // Steps
+    const stepsList = document.getElementById('recipe-steps-list');
+    let stepsHtml = '';
+    recipe.steps.forEach(step => {
+      stepsHtml += `<li style="margin-bottom: var(--space-12);">${step}</li>`;
+    });
+    stepsList.innerHTML = stepsHtml;
+
+    // Ingredients
+    const ingList = document.getElementById('recipe-ingredients-list');
+    let ingHtml = '';
+    recipe.ingredients.forEach((ing, idx) => {
+      let productMeta = '';
+      let isChecked = 'checked';
+      let isDisabled = '';
+      
+      if (ing.productId) {
+        const p = RUJEEMART_DATA.products.find(x => x.id === ing.productId);
+        if (p) {
+          productMeta = `<br><span style="font-size: 11px; color: var(--green-800); font-weight: var(--weight-body-bold);">Match: ${p.name} - CAD $${p.price.toFixed(2)}</span>`;
+        }
+      } else {
+        // Staple item like water or salt
+        isChecked = '';
+        isDisabled = 'disabled';
+        productMeta = `<br><span style="font-size: 11px; color: var(--muted);">Pantry staple (Not sold on store)</span>`;
+      }
+
+      ingHtml += `
+        <div style="margin-bottom: var(--space-12); display: flex; align-items: flex-start; gap: var(--space-8);">
+          <input type="checkbox" id="ing_check_${idx}" ${isChecked} ${isDisabled} data-id="${ing.productId || ''}" style="margin-top: 4px; accent-color: var(--green-800);">
+          <label for="ing_check_${idx}" style="font-size: var(--text-supporting); line-height: var(--lh-supporting); cursor: pointer;">
+            <strong>${ing.requiredAmount}</strong> of ${ing.name}
+            ${productMeta}
+          </label>
+        </div>
+      `;
+    });
+    ingList.innerHTML = ingHtml;
+  });
+
+  function addRecipeIngredientsToCart() {
+    if (!currentRecipe) return;
+    
+    let addedCount = 0;
+    const checkboxes = document.querySelectorAll('#recipe-ingredients-list input[type="checkbox"]:checked');
+    
+    checkboxes.forEach(cb => {
+      const id = cb.dataset.id;
+      if (id && window.Cart) {
+        window.Cart.add(id, 1);
+        addedCount++;
+      }
+    });
+
+    if (addedCount > 0) {
+      window.RujeeMart.showToast('Ingredients Added', `${addedCount} ingredients added to your shopping cart.`, 'success');
+    } else {
+      alert('Please check at least one ingredient match to add.');
+    }
+  }
+</script>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand-col">
+        <a href="index.html" class="logo" style="color: #fff;">Rujee<span>Mart</span></a>
+        <p>Authentic Sri Lankan favourites, thoughtfully selected and safely delivered to customers across Canada.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Shop Catalog</div>
+        <ul class="footer-links">
+          <li><a href="category.html?slug=grocery">Groceries</a></li>
+          <li><a href="category.html?slug=spices-cooking">Spices & Seasoning</a></li>
+          <li><a href="category.html?slug=ayurveda-wellness">Ayurveda & Herbs</a></li>
+          <li><a href="category.html?slug=beauty-personal-care">Personal Care</a></li>
+          <li><a href="category.html?slug=cakes-bakery">Cakes & Treats</a></li>
+          <li><a href="deals.html">Weekly Offers</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Customer Service</div>
+        <ul class="footer-links">
+          <li><a href="delivery.html">Delivery Policy</a></li>
+          <li><a href="returns.html">Returns & Refunds</a></li>
+          <li><a href="faq.html">Help Center / FAQ</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="track-order.html">Track Demo Order</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Company Info</div>
+        <ul class="footer-links">
+          <li><a href="about.html">About RujeeMart</a></li>
+          <li><a href="authenticity.html">Sourcing & Authenticity</a></li>
+          <li><a href="brands.html">Brand Directory</a></li>
+          <li><a href="recipes.html">Recipes Hub</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Newsletter</div>
+        <p class="footer-newsletter-text">Sri Lankan flavours, useful guides and member offers—sent thoughtfully.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing (Demo)!'); this.reset();">
+          <input type="email" class="newsletter-input" placeholder="Your email address" aria-label="Email address for newsletter" required>
+          <button type="submit" class="newsletter-btn">Subscribe</button>
+        </form>
+        <span class="newsletter-consent">You can unsubscribe at any time. We respect your data privacy.</span>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <div class="footer-copyright">
+        &copy; 2026 RujeeMart Canada. All rights reserved. Prototype Mockup.
+        <span style="margin-left: 20px;">
+          <a href="privacy.html" style="color: var(--muted); margin-right: 10px;">Privacy Policy</a>
+          <a href="terms.html" style="color: var(--muted);">Terms & Conditions</a>
+        </span>
+      </div>
+      <div class="footer-payment-methods">
+        <span>Payment Sandbox:</span>
+        <svg width="36" height="24" viewBox="0 0 36 24" fill="currentColor" aria-hidden="true"><rect width="36" height="24" rx="3" fill="rgba(255,255,255,0.08)"></rect><text x="6" y="16" font-size="10" font-family="Arial" fill="#999">VISA</text></svg>
+        <svg width="36" height="24" viewBox="0 0 36 24" fill="currentColor" aria-hidden="true"><rect width="36" height="24" rx="3" fill="rgba(255,255,255,0.08)"></rect><text x="6" y="16" font-size="9" font-family="Arial" fill="#999">MCARD</text></svg>
+        <svg width="36" height="24" viewBox="0 0 36 24" fill="currentColor" aria-hidden="true"><rect width="36" height="24" rx="3" fill="rgba(255,255,255,0.08)"></rect><text x="6" y="16" font-size="10" font-family="Arial" fill="#999">AMEX</text></svg>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Cart Drawer Panel -->
+  <div class="cart-drawer-overlay"></div>
+  <div class="cart-drawer" tabindex="-1" role="dialog" aria-modal="true" aria-label="Your shopping cart">
+    <div class="cart-drawer-header">
+      <h2 class="cart-drawer-title">Shopping Cart</h2>
+      <button class="cart-drawer-close" aria-label="Close cart drawer">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    
+    <!-- Free Shipping Progress Bar -->
+    <div class="shipping-meter-wrapper">
+      <div class="shipping-meter-text">Add <span>CAD $75.00</span> more for Free Shipping.</div>
+      <div class="shipping-meter-bar">
+        <div class="shipping-meter-fill"></div>
+      </div>
+    </div>
+    
+    <!-- Cart Items Scroll List -->
+    <div class="cart-drawer-items"></div>
+    
+    <!-- Cart Drawer Footer -->
+    <div class="cart-drawer-footer">
+      <div class="cart-drawer-summary-row">
+        <span>Estimated Subtotal</span>
+        <span class="cart-drawer-subtotal-val" style="font-weight: var(--weight-body-bold);">CAD $0.00</span>
+      </div>
+      <p class="muted" style="font-size: var(--text-micro); margin-bottom: var(--space-16);">Shipping charges and taxes calculated at checkout.</p>
+      <div class="cart-drawer-actions">
+        <a href="cart.html" class="btn btn-secondary btn-full">View Cart Page</a>
+        <a href="checkout.html" class="btn btn-primary btn-full">Proceed to Checkout</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Navigation Bar (Hidden on desktop) -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
+    <a href="index.html" class="mobile-nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+      </svg>
+      Home
+    </a>
+    <a href="shop.html" class="mobile-nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="4" y1="9" x2="20" y2="9"></line>
+        <line x1="4" y1="15" x2="20" y2="15"></line>
+        <line x1="10" y1="3" x2="8" y2="21"></line>
+        <line x1="16" y1="3" x2="14" y2="21"></line>
+      </svg>
+      Categories
+    </a>
+    <a href="wishlist.html" class="mobile-nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+      </svg>
+      Wishlist
+    </a>
+    <a href="account.html" class="mobile-nav-item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+        <circle cx="12" cy="7" r="4"></circle>
+      </svg>
+      Account
+    </a>
+  </nav>
+
+  <!-- Cookie Consent Banner -->
+  <div id="cookie-consent-banner" class="cookie-banner" role="region" aria-label="Cookie consent banner">
+    <div class="cookie-banner-content">
+      This is a prototype ecommerce store demonstration. We use mock storage parameters to persist your demo cart and wishlist locally. Review our terms for legal details.
+    </div>
+    <div class="cookie-banner-actions">
+      <button id="cookie-reject-btn" class="btn btn-secondary" style="height: 36px; padding: 0 var(--space-16); font-size: var(--text-supporting);">Reject Cookies</button>
+      <button id="cookie-accept-btn" class="btn btn-primary" style="height: 36px; padding: 0 var(--space-16); font-size: var(--text-supporting);">Accept Cookies</button>
+    </div>
+  </div>
+
+  <!-- Database & Core Engines -->
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/wishlist.js"></script>
+  <script src="assets/js/search.js"></script>
+  <script src="assets/js/filters.js"></script>
+  <script src="assets/js/checkout.js"></script>
+  <script src="assets/js/account.js"></script>
+</body>
+</html>

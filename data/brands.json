@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "mangalapathy",
+    "name": "Mangalapathy",
+    "origin": "Sri Lanka",
+    "description": "Renowned for traditional herbal bath powders and authentic Ayurveda products.",
+    "logo": "assets/images/brand/mangalapathy.svg"
+  },
+  {
+    "slug": "harischandra",
+    "name": "Harischandra",
+    "origin": "Sri Lanka",
+    "description": "A household name in Sri Lanka for premium coffee, noodles, and pure coconut soaps.",
+    "logo": "assets/images/brand/harischandra.svg"
+  },
+  {
+    "slug": "wijaya",
+    "name": "Wijaya",
+    "origin": "Sri Lanka",
+    "description": "Providing authentic, high-quality spices, flour, and traditional ingredients since 1989.",
+    "logo": "assets/images/brand/wijaya.svg"
+  },
+  {
+    "slug": "link-natural",
+    "name": "Link Natural",
+    "origin": "Sri Lanka",
+    "description": "Pioneering research-backed herbal healthcare, personal care, and wellness remedies.",
+    "logo": "assets/images/brand/link.svg"
+  }
+]

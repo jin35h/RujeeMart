@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "grocery",
+    "name": "Grocery",
+    "description": "Authentic staples, rice varieties, lentils, and traditional pantry essentials.",
+    "image": "assets/images/categories/grocery.svg"
+  },
+  {
+    "slug": "spices-cooking",
+    "name": "Spices & Cooking",
+    "description": "Premium ground spices, curry powders, and aromatics from Sri Lanka.",
+    "image": "assets/images/categories/spices.svg"
+  },
+  {
+    "slug": "ayurveda-wellness",
+    "name": "Ayurveda & Wellness",
+    "description": "Traditional herbal teas, powders, and wellness oils for daily care.",
+    "image": "assets/images/categories/wellness.svg"
+  },
+  {
+    "slug": "beauty-personal-care",
+    "name": "Beauty & Personal Care",
+    "description": "Herbal baby care, skin packs, oral health, and hair treatments.",
+    "image": "assets/images/categories/beauty.svg"
+  },
+  {
+    "slug": "cakes-bakery",
+    "name": "Cakes & Bakery",
+    "description": "Freshly baked Sri Lankan butter cakes, date cakes, and tea-time treats.",
+    "image": "assets/images/categories/bakery.svg"
+  }
+]

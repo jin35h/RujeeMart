@@ -1,0 +1,93 @@
+:root {
+  /* Brand Palette */
+  --green-950: #082b21;
+  --green-900: #0c3528;
+  --green-800: #164e3b;
+  --green-700: #1d624b;
+  --green-100: #e9f4ef;
+  --green-50: #f4faf7;
+  
+  --amber-600: #d88719;
+  --amber-500: #e9a23b;
+  --amber-100: #fff0d5;
+  
+  --ivory: #fffdf8;
+  --surface: #ffffff;
+  
+  --ink: #18201d;
+  --muted: #66716c;
+  --border: #e2e8e4;
+  
+  /* Alerts & Special States */
+  --sale: #c43d31;
+  --sale-soft: #fff0ee;
+  --success: #137a52;
+  --warning: #9a6300;
+  --error: #b42318;
+  --focus: #2563eb;
+  
+  /* Typography Families */
+  --font-headings: 'Manrope', Arial, sans-serif;
+  --font-body: 'Inter', Arial, sans-serif;
+  
+  /* Typography Sizes */
+  --text-h1-desktop: 44px;
+  --text-h1-mobile: 32px;
+  --text-h2-desktop: 32px;
+  --text-h2-mobile: 26px;
+  --text-h3-desktop: 22px;
+  --text-h3-mobile: 20px;
+  
+  --text-body-large: 18px;
+  --text-body: 16px;
+  --text-supporting: 14px;
+  --text-micro: 12px;
+  
+  /* Font Weights */
+  --weight-h1: 750;
+  --weight-h2: 720;
+  --weight-h3: 700;
+  --weight-body-bold: 600;
+  --weight-body-medium: 500;
+  --weight-body: 400;
+
+  /* Line Heights */
+  --lh-h1: 1.08;
+  --lh-h2: 1.15;
+  --lh-h3: 1.25;
+  --lh-body-large: 1.65;
+  --lh-body: 1.6;
+  --lh-supporting: 1.5;
+  
+  /* Border Radius */
+  --radius-inputs: 10px;
+  --radius-buttons: 12px;
+  --radius-cards: 16px;
+  --radius-hero: 22px;
+  
+  /* Shadows */
+  --shadow-card: 0 1px 3px rgba(8, 43, 33, 0.05);
+  --shadow-card-hover: 0 12px 32px rgba(8, 43, 33, 0.10);
+  --shadow-drawer: 0 24px 64px rgba(8, 43, 33, 0.18);
+  
+  /* Page Layout & Spacing System */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-40: 40px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --space-80: 80px;
+  --space-96: 96px;
+  
+  --max-width: 1440px;
+  
+  /* Transitions */
+  --transition-fast: 120ms ease;
+  --transition-normal: 220ms ease;
+  --transition-slow: 280ms ease;
+}

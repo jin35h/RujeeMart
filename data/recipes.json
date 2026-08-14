@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "sri-lankan-dosa-breakfast",
+    "name": "Sri Lankan Dosa Breakfast",
+    "description": "A classic South Asian breakfast consisting of crispy fermented crepes, served with spicy dhal curry and fresh coconut sambol.",
+    "prepTime": "20 mins",
+    "cookTime": "15 mins",
+    "servings": "4",
+    "image": "assets/images/editorial/dosa.svg",
+    "ingredients": [
+      { "name": "Premium Red Rice Flour", "productId": "p018", "requiredAmount": "2 cups" },
+      { "name": "Coconut Milk", "productId": "p006", "requiredAmount": "1 can (400ml)" },
+      { "name": "Fennel Seeds", "productId": "p003", "requiredAmount": "1/2 tsp" },
+      { "name": "Cinnamon Stick", "productId": "p007", "requiredAmount": "1 small piece" },
+      { "name": "Water", "productId": null, "requiredAmount": "As needed" },
+      { "name": "Salt", "productId": null, "requiredAmount": "To taste" }
+    ],
+    "steps": [
+      "In a large bowl, whisk the red rice flour and salt together.",
+      "Gradually add warm water and whisk until a thin crepe-like batter is achieved.",
+      "Allow the batter to rest for at least 15 minutes.",
+      "Heat a non-stick skillet or tawa over medium heat and lightly grease with coconut oil.",
+      "Pour a ladle of batter onto the center and spread it outwards in a circular motion to make it thin and crispy.",
+      "Cook for 2 minutes until the edges turn golden brown, then flip and cook for another minute.",
+      "Serve warm with coconut sambol and dhal curry."
+    ],
+    "substitutions": "You can substitute Red Rice Flour with standard rice flour or Kurakkan flour for a different flavor profile.",
+    "cautions": "Ensure the skillet is well heated before pouring the batter to prevent sticking.",
+    "featured": true
+  },
+  {
+    "slug": "ceylon-cinnamon-chicken-curry",
+    "name": "Ceylon Cinnamon Chicken Curry",
+    "description": "An aromatic Sri Lankan chicken curry enriched with roasted spices and sweet Alba Ceylon Cinnamon sticks.",
+    "prepTime": "15 mins",
+    "cookTime": "30 mins",
+    "servings": "4",
+    "image": "assets/images/editorial/chicken-curry.svg",
+    "ingredients": [
+      { "name": "Roasted Curry Powder", "productId": "p003", "requiredAmount": "2 tbsp" },
+      { "name": "Pure Ceylon Cinnamon Sticks", "productId": "p007", "requiredAmount": "1 stick" },
+      { "name": "Ground Red Chilli Powder", "productId": "p009", "requiredAmount": "1 tsp" },
+      { "name": "Organic Coconut Milk", "productId": "p006", "requiredAmount": "1 can (400ml)" },
+      { "name": "Chicken thighs, cubed", "productId": null, "requiredAmount": "500g" },
+      { "name": "Onion, garlic, and ginger chopped", "productId": null, "requiredAmount": "As needed" }
+    ],
+    "steps": [
+      "Marinate chicken with roasted curry powder, chilli powder, salt, and ginger-garlic paste for 20 minutes.",
+      "Heat oil in a pan, add onions, garlic, and the Ceylon cinnamon stick. Sauté until fragrant.",
+      "Add marinated chicken and sear for 5 minutes until browned.",
+      "Pour in coconut milk and simmer on low heat for 20-25 minutes until chicken is tender and gravy is thick.",
+      "Adjust seasoning and serve hot with red basmati rice."
+    ],
+    "substitutions": "Can be made with potatoes or tofu for a vegan alternative.",
+    "cautions": "Do not boil coconut milk on high heat as it may curdle.",
+    "featured": false
+  }
+]

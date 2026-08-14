@@ -1,0 +1,21 @@
+{
+  "storeName": "RujeeMart Canada",
+  "storeTagline": "Authentic Sri Lankan Favourites",
+  "contactEmail": "support@rujeemart.ca",
+  "contactPhone": "+1 (800) 555-0199",
+  "contactAddress": "100 Yonge St, Toronto, ON M5C 2W1, Canada",
+  "supportHours": "Mon - Fri: 9:00 AM - 6:00 PM EST",
+  "freeShippingThresholdCents": 7500,
+  "currency": "CAD",
+  "currencySymbol": "CAD $",
+  "promoCodes": {
+    "WELCOME10": { "type": "percentage", "value": 10, "minOrderCents": 3000 },
+    "FREESHIP": { "type": "free_shipping", "value": 0, "minOrderCents": 5000 },
+    "RUJEE5": { "type": "fixed", "value": 500, "minOrderCents": 2000 }
+  },
+  "shippingRates": [
+    { "name": "Standard Delivery", "chargeCents": 999, "estimatedDays": "3-5 business days" },
+    { "name": "Express Delivery", "chargeCents": 1899, "estimatedDays": "1-2 business days" }
+  ],
+  "announcement": "Delivery options shown at checkout. Authentic Sri Lankan groceries, wellness & treats."
+}
