@@ -66,7 +66,7 @@ window.Account = {
     addresses.forEach((addr, idx) => {
       html += `
         <div class="checkout-panel" style="margin-bottom: var(--space-16);">
-          <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: var(--space-8);">
+          <div class="mobile-wrap-row" style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: var(--space-8);">
             <h4 style="font-family: var(--font-headings); font-weight: var(--weight-body-bold);">${addr.label}</h4>
             ${idx === 0 ? '<span class="badge badge-new" style="background-color: var(--green-100); color: var(--green-900);">Default</span>' : ''}
           </div>
@@ -179,17 +179,18 @@ window.Account = {
     }
 
     let html = `
-      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: var(--text-supporting);">
-        <thead>
-          <tr style="border-bottom: 2px solid var(--border); color: var(--green-950);">
-            <th style="padding: var(--space-12) var(--space-8);">Order ID</th>
-            <th style="padding: var(--space-12) var(--space-8);">Date</th>
-            <th style="padding: var(--space-12) var(--space-8);">Status</th>
-            <th style="padding: var(--space-12) var(--space-8);">Total</th>
-            <th style="padding: var(--space-12) var(--space-8); text-align: right;">Action</th>
-          </tr>
-        </thead>
-        <tbody>
+      <div class="responsive-table">
+        <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: var(--text-supporting);">
+          <thead>
+            <tr style="border-bottom: 2px solid var(--border); color: var(--green-950);">
+              <th style="padding: var(--space-12) var(--space-8);">Order ID</th>
+              <th style="padding: var(--space-12) var(--space-8);">Date</th>
+              <th style="padding: var(--space-12) var(--space-8);">Status</th>
+              <th style="padding: var(--space-12) var(--space-8);">Total</th>
+              <th style="padding: var(--space-12) var(--space-8); text-align: right;">Action</th>
+            </tr>
+          </thead>
+          <tbody>
     `;
 
     history.forEach(order => {
@@ -213,7 +214,7 @@ window.Account = {
       `;
     });
 
-    html += `</tbody></table>`;
+    html += `</tbody></table></div>`;
     container.innerHTML = html;
   },
 
@@ -241,7 +242,7 @@ window.Account = {
     let itemsHtml = '';
     order.items.forEach(item => {
       itemsHtml += `
-        <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border); padding: var(--space-12) 0;">
+        <div class="mobile-wrap-row" style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border); padding: var(--space-12) 0;">
           <div>
             <strong style="color: var(--green-950);">${item.name}</strong>
             <div class="muted" style="font-size: var(--text-micro);">Qty: ${item.quantity}</div>
@@ -258,7 +259,7 @@ window.Account = {
     const tot = order.total;
 
     let detailHtml = `
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-24); border-bottom: 1px solid var(--border); padding-bottom: var(--space-16);">
+      <div class="mobile-wrap-row" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-24); border-bottom: 1px solid var(--border); padding-bottom: var(--space-16);">
         <div>
           <h2 style="font-size: var(--text-h3-desktop);">Order ${order.orderId}</h2>
           <p class="muted">Placed on ${order.date}</p>

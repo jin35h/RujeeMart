@@ -181,14 +181,14 @@
     </ol>
   </nav>
 
-  <div class="checkout-layout" style="grid-template-columns: 7fr 5fr; margin-top: var(--space-20);">
+  <div class="checkout-layout" style="margin-top: var(--space-20);">
     <!-- Form -->
     <div class="checkout-panel">
       <h1 style="font-size: var(--text-h2-desktop); margin-bottom: var(--space-8);">We're here to help</h1>
       <p class="muted" style="margin-bottom: var(--space-24);">Submit your request below. We generally respond to email queries within 24 business hours.</p>
       
       <form onsubmit="event.preventDefault(); alert('Demo Message Sent!'); this.reset();">
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-16);">
+        <div class="grid grid-cols-2" style="gap: var(--space-16);">
           <div class="form-group">
             <label for="contact-name" class="form-label">Full Name</label>
             <input type="text" id="contact-name" class="form-control" required>

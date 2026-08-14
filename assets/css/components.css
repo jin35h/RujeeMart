@@ -127,6 +127,13 @@
   accent-color: var(--green-800);
 }
 
+.form-row-city-prov {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: var(--space-16);
+}
+
+
 /* ==========================================================================
    GLOBAL HEADER
    ========================================================================== */

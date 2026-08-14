@@ -208,7 +208,7 @@
           <div class="checkout-panel">
             <h2 style="font-size: var(--text-h3-desktop); margin-bottom: var(--space-20);">Shipping Address</h2>
             
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-16);">
+            <div class="grid grid-cols-2" style="gap: var(--space-16);">
               <div class="form-group">
                 <label for="checkout-firstname" class="form-label">First Name</label>
                 <input type="text" id="checkout-firstname" class="form-control" required>
@@ -224,7 +224,7 @@
               <input type="text" id="checkout-address" class="form-control" placeholder="Street Address, Apt or Suite number" required>
             </div>
 
-            <div style="display: grid; grid-template-columns: 2fr 1fr 1fr; gap: var(--space-16);">
+            <div class="form-row-city-prov">
               <div class="form-group">
                 <label for="checkout-city" class="form-label">City</label>
                 <input type="text" id="checkout-city" class="form-control" required>
@@ -270,7 +270,7 @@
             </div>
           </div>
           
-          <div style="display: flex; gap: var(--space-16);">
+          <div class="mobile-actions-row" style="display: flex; gap: var(--space-16);">
             <button class="btn btn-secondary" data-action="prev-step">Back</button>
             <button class="btn btn-primary" data-action="next-step">Continue to Payment</button>
           </div>
@@ -294,7 +294,7 @@
               <input type="text" id="checkout-cardnumber" class="form-control" placeholder="4111 2222 3333 4444" required>
             </div>
 
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-16); margin-bottom: 0;">
+            <div class="grid grid-cols-2" style="gap: var(--space-16); margin-bottom: 0;">
               <div class="form-group">
                 <label for="checkout-cardexpiry" class="form-label">Expiry (MM/YY)</label>
                 <input type="text" id="checkout-cardexpiry" class="form-control" placeholder="12/28" required>
@@ -306,7 +306,7 @@
             </div>
           </div>
           
-          <div style="display: flex; gap: var(--space-16);">
+          <div class="mobile-actions-row" style="display: flex; gap: var(--space-16);">
             <button class="btn btn-secondary" data-action="prev-step">Back</button>
             <button class="btn btn-primary" data-action="next-step">Continue to Review</button>
           </div>
@@ -334,7 +334,7 @@
             </div>
           </div>
           
-          <div style="display: flex; gap: var(--space-16);">
+          <div class="mobile-actions-row" style="display: flex; gap: var(--space-16);">
             <button class="btn btn-secondary" data-action="prev-step">Back</button>
             <button type="submit" class="btn btn-primary">Place Demo Order</button>
           </div>
@@ -377,7 +377,7 @@
         </div>
 
         <!-- Coupon input collapsed box -->
-        <div style="display: flex; gap: var(--space-8); margin-top: var(--space-8);">
+        <div class="inline-form-row" style="display: flex; gap: var(--space-8); margin-top: var(--space-8);">
           <input type="text" id="checkout-coupon-input" class="form-control" placeholder="Promo Code" style="height: 38px; text-transform: uppercase;">
           <button class="btn btn-primary" id="checkout-coupon-btn" style="height: 38px; padding: 0 var(--space-16);">Apply</button>
         </div>
